@@ -45,3 +45,29 @@ Account maken: kan via facebook of een account aanmaken met mailadres.
 Chatten: Berichten versturen en ontvangen kan alleen met eigen matches. 
 Facetime: niet beschikbaar
 
+
+## Parship
+![Homepagina parship](https://user-images.githubusercontent.com/37700441/53461306-6f3b8380-3a40-11e9-949c-83f0aabc9356.png)
+
+### Beschrijving
+Parship is een datingsite voor **serieuze relaties**, dit is hun slogan ook.
+
+### Het gebruik van de app
+De datingsite is bedoeld om serieuze relaties te vormen. Matches worden op basis van een persoonlijkheidstest gevormd.
+
+### Doelgroep
+Parship is gericht op volwassenen boven de 25 die hoogopgeleid zijn. 76% van hun gebruikers zijn ouder dan 30.
+[bron](https://www.parship.nl/?pscode=01_500_32500_0490_0005_0531_empty_AF%28EN%29QR3J0XEZHSwp0ZFFUQTFUWBFURPlTQOhEMoNEd6pkQWlUQ0E2XlVTeyEWaJ1EaDJ2bRlUYJFUR9QWasN2ZID_GV1551234758.5423254.f33339ca-3a37-11e9-a65d-00155d50bc2eID&cj=YToyOntzOjI6ImlkIjtzOjM4OiJjamYzMzNkNDQ4LTNhMzctMTFlOS1hNjVkLTAwMTU1ZDUwYmMyZSI7czo2OiJleHBpcmUiO2k6MTYxNDMwNjc1ODt9) 
+
+### Stijl pagina
+De kleuren die de pagina gebruikt zijn vooral de kleuren van de liefde; rood en wit.
+
+### Gebruikersinteracties
+Account maken: kan via facebook of een account aanmaken met mailadres.
+
+Upgrade account: De mogelijkheid is er om je account up te graden dmv. een maandelijks abonnement. Hierdoor krijg je extra features: 
+* Onbeperkt berichten uitwisselen
+* Zoekfunctie gebruiken
+* Profielcheck
+* Bezoekers van je eigen profiel bekijken
+
