@@ -71,3 +71,20 @@ Upgrade account: De mogelijkheid is er om je account up te graden dmv. een maand
 * Profielcheck
 * Bezoekers van je eigen profiel bekijken
 
+
+#Persona
+Pieter is 23 jaar oud en wilt meer in contact komen met vrouwen. Het probleem is dat hij alleen niet op ze durft af te stappen, daarom maakt hij gebruik van de datingsite.
+
+##User search
+Pieter is opzoek naar een vrouw.
+
+##User actions
+* Account maken
+* Gegevens invullen
+* Berichten kunnen sturen naar ze matches
+* Foto's kunnen uitwisselen
+
+##Playful user interactions
+* Elkaar GIF's sturen
+* Liken / Unliken
+
