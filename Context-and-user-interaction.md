@@ -75,7 +75,7 @@ Upgrade account: De mogelijkheid is er om je account up te graden dmv. een maand
 # Persona
 
 Pieter is 23 jaar oud en wilt meer in contact komen met vrouwen. Het probleem is dat hij alleen niet op ze durft af te stappen, daarom maakt hij gebruik van de datingsite.
-
+![pieter](https://i.kym-cdn.com/entries/icons/facebook/000/007/539/collegesenior.jpg)
 ## User search
 Pieter is opzoek naar een vrouw.
 
