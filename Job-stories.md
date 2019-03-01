@@ -12,4 +12,6 @@ __# Job story's
 
 ## Gekozen job story
 
-Mijn eerste keuze ging uit naar mijn Job Story #1  _When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._
+Mijn eerste keuze ging uit naar mijn Job Story #1  "_When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._" Na feedback te hebben gekregen op mijn job story van andere studenten, bleek het een te complexe job story te zijn om uit te voeren.
+
+Vervolgens ben ik verder gaan kijken naar welke job story's ik nog meer had en heb ik gekozen voor de volgende: #5 _**When I am looking for a date, I want to share some information about me (study, hobby's, age, city), so that people can get a first impression of me.**_
