@@ -13,4 +13,4 @@
 
 ## Gekozen job story
 
-Mijn eerste keuze ging uit naar mijn Job Story #1  >_ When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._>
+Mijn eerste keuze ging uit naar mijn Job Story #1  _ When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._
