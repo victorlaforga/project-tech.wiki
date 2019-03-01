@@ -1,4 +1,4 @@
-# Job story's
+__# Job story's
  
 1. When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message.
 
@@ -10,7 +10,6 @@
 
 5. When I am swiping through the app, I want to share some of my matches with friends, so that they can see what matches I have.
 
-
 ## Gekozen job story
 
-Mijn eerste keuze ging uit naar mijn Job Story #1  _ When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._
+Mijn eerste keuze ging uit naar mijn Job Story #1  _When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._
