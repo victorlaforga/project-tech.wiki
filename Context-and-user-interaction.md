@@ -75,7 +75,10 @@ Upgrade account: De mogelijkheid is er om je account up te graden dmv. een maand
 # Persona
 
 Pieter is 23 jaar oud en wilt meer in contact komen met vrouwen. Het probleem is dat hij alleen niet op ze durft af te stappen, daarom maakt hij gebruik van deze datingsite. Op deze manier wilt hij nieuwe meiden ontmoeten door ze met ze gaan koken. Zijn grootste hobby is koken. Doormiddel van deze datingsite wilt hij nieuwe meiden ontmoeten die ook van koken houden, om vervolgens samen te koken en eten. 
+
 ![pieter](https://user-images.githubusercontent.com/37700441/53884320-9fc08600-401b-11e9-9ff3-f619d6c9d91d.jpg)
+
+
 ## User search
 Pieter is opzoek naar een vrouw waarmee hij samen kan koken.
 
