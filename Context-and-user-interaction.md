@@ -74,16 +74,17 @@ Upgrade account: De mogelijkheid is er om je account up te graden dmv. een maand
 
 # Persona
 
-Pieter is 23 jaar oud en wilt meer in contact komen met vrouwen. Het probleem is dat hij alleen niet op ze durft af te stappen, daarom maakt hij gebruik van de datingsite.
-![pieter](https://i.kym-cdn.com/entries/icons/facebook/000/007/539/collegesenior.jpg)
+Pieter is 23 jaar oud en wilt meer in contact komen met vrouwen. Het probleem is dat hij alleen niet op ze durft af te stappen, daarom maakt hij gebruik van deze datingsite. Op deze manier wilt hij nieuwe meiden ontmoeten door ze met ze gaan koken. Zijn grootste hobby is koken. Doormiddel van deze datingsite wilt hij nieuwe meiden ontmoeten die ook van koken houden, om vervolgens samen te koken en eten. 
+![pieter](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjJ2fzLy-3gAhXIb1AKHYRCDuQQjRx6BAgBEAU&url=https%3A%2F%2Fsubgroep33gezondeten.wordpress.com%2Fhome%2F&psig=AOvVaw2qf8xk1vzmd5SY4p04Iuqu&ust=1551964271843499)
 ## User search
-Pieter is opzoek naar een vrouw.
+Pieter is opzoek naar een vrouw waarmee hij samen kan koken.
 
 ## User actions
 * Account maken
 * Gegevens invullen
 * Berichten kunnen sturen naar ze matches
 * Foto's kunnen uitwisselen
+
 
 ## Playful user interactions
 * Elkaar GIF's sturen
