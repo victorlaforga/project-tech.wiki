@@ -14,8 +14,9 @@
 
 Mijn eerste keuze ging uit naar mijn Job Story #1  "_When I am looking for a date, I want to see a list with my matches so I can get in contact with one of my matches bij sending them a message._" Na feedback te hebben gekregen op mijn job story van andere studenten, bleek het een te complexe job story te zijn om uit te voeren.
 
-Vervolgens ben ik verder gaan kijken naar welke job story's ik nog meer had en heb ik gekozen voor de volgende: #5 _**When I am looking for a date, I want to share some information about me (study, hobby's, age, city), so that people can get a first impression of me.**_
+Vervolgens ben ik verder gaan kijken naar welke job story's ik nog meer had en heb ik gekozen voor de volgende: #5 When I am looking for a date, I want to share some information about me (study, hobby's, age, city), so that people can get a first impression of me.
 
-**EDIT: **
+**EDIT:**
+
 Verbeterde job story: **_When I am looking for a cooking date, I want to share my favorite recipe with my match (favorite recipes, cooking skills, favorite food), so that people know what I like to cook._**
 ***
