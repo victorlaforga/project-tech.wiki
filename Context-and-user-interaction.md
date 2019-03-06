@@ -96,3 +96,7 @@ Pieter is opzoek naar een vrouw waarmee hij samen kan koken.
 ## Moodboard
 
 ![moodboard](https://user-images.githubusercontent.com/37700441/53887998-b4a11780-4023-11e9-8b33-ce850b22e06e.png)
+
+## Style/Kleurgebruik
+
+![kleurgebruik](https://user-images.githubusercontent.com/37700441/53889803-570eca00-4027-11e9-8f34-9f737c2ea118.png)
