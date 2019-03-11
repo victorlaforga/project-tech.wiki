@@ -20,3 +20,5 @@ Vervolgens ben ik verder gaan kijken naar welke job story's ik nog meer had en h
 
 Verbeterde job story: **_When I am looking for a cooking date, I want to share my favorite recipe with my match (favorite recipes, cooking skills, favorite food), so that people know what I like to cook._**
 ***
+
+First I want the user to be able to make their own recipe, so they can save it and send it to their match.
