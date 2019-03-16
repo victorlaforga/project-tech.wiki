@@ -1,7 +1,7 @@
 # Week 4: Atom, updating Job Story & Linting
 
 ## Brackets --> Atom
-In this week i switched from brackets to atom. The reason I did this was because atom had a lot of plugins (and themes), but also it has a very good git integration. I have chosen my theme and installed several plugins like eslint, color-picker, beautify etc.
+Deze week ben ik geswitcht van brackets naar Atom. De reden hiervoor is omdat atom veel plug-ins (en thema's) heeft, maar ook een hele goede git integratie. Ik heb mijn eigen thema gekozen en een aantal plug-ins geïnstalleerd zoals color-picker, eslint, beautify etc.
 
 ![screenshot my atom](https://user-images.githubusercontent.com/37700441/54478086-db730100-480e-11e9-90d6-c4ebf0f59a4d.png)
 
@@ -9,5 +9,5 @@ In this week i switched from brackets to atom. The reason I did this was because
 
 Verbeterde job story: _**When I am looking for a cooking date, I want to share my favorite recipe with my match (favorite recipes, cooking skills, favorite food), so that people know what I like to cook**_
 
-This is my job story that I've made more concrete. At this moment I'm able to let the user make their own recipe and save it in the server. This is the first step of my job story. I hope I also am able to fix the second part of the job story, which is to send it to a match.
+Dit is mijn job story die ik zo concreet mogelijk heb proberen te maken. Op dit moment heb ik het eerste deel van me job story af. Mijn gebruiker kan een recept aanmaken, deze wordt dan ook vervolgens tijdelijk opgeslagen in de server. De tweede stap is om het recept te delen met een match. Ik hoop dat ik hier nog aan toe kom.
 
