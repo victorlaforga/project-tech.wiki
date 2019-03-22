@@ -7,7 +7,7 @@ Deze week ben ik geswitcht van brackets naar Atom. De reden hiervoor is omdat at
 
 ## Updating job story
 
-Verbeterde job story: _**When I am looking for a cooking date, I want to share my favorite recipe with my match (favorite recipes, cooking skills, favorite food), so that people know what I like to cook**_
+Verbeterde job story: _**When I am looking for a cooking date, I want to make my own recipe and save it to the database (so I can eventually share it with my match), so that people know what I like to cook**_
 
 Dit is mijn job story die ik zo concreet mogelijk heb proberen te maken. Op dit moment heb ik het eerste deel van me job story af. Mijn gebruiker kan een recept aanmaken, deze wordt dan ook vervolgens tijdelijk opgeslagen in de server. De tweede stap is om het recept te delen met een match. Ik hoop dat ik hier nog aan toe kom.
 
