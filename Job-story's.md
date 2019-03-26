@@ -18,7 +18,7 @@ Vervolgens ben ik verder gaan kijken naar welke job story's ik nog meer had en h
 
 **EDIT:**
 
-Verbeterde job story: **_When I am looking for a cooking date, I want to upload my favorite recipe, (ingredients, amount, description), so that people know what I like to cook._**
+Verbeterde job story: **_When I am looking for a cooking date, I want to upload my favorite recipe (ingredients, amount, description), so that people know what I like to cook._**
 ***
 
 First I want the user to be able to make their own recipe, so they can save it and send it to their match.
