@@ -4,3 +4,15 @@
 
 * [NPM](https://www.npmjs.com/) - NPM website gebruikt om uit te vinden hoe een package geinstalleerd moest worden, en waarvoor een package gebruikt wordt en hoe.
 
+* [Youtube tutorial - MongoDB & Sessions](https://www.youtube.com/watch?v=s_MEIXDo0-Q) - NPM website gebruikt om uit te vinden hoe een package geïnstalleerd moest worden, en waarvoor een package gebruikt wordt en hoe.
+
+
+Klasgenoten:
+Kaan, Sajjad & Kris hebben mij ook geholpen met problemen waar ik zelf niet uit kwam.
+
+
+
+
+
+
+
